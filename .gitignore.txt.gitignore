@@ -1,0 +1,10 @@
+# venv e cache: NON inviarli su GitHub
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# file temporanei
+.DS_Store
+Thumbs.db
